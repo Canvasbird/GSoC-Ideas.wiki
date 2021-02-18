@@ -1,6 +1,6 @@
 ## Welcome to the GSoC 2021 Ideas!
 
-We encourage students to come up with their own ideas. Please make sure to follow our [proposal template]() while making the proposal. Also, don't forget to checkout these important links below:
+We encourage students to come up with their own ideas. Please make sure to follow our [proposal template](https://github.com/Canvasbird/GSoC-Ideas/wiki/GSoC-2021-Proposal) while making the proposal. Also, don't forget to checkout these important links below:
 
 **IMPORTANT LINKS:**
 
@@ -16,7 +16,7 @@ We encourage students to come up with their own ideas. Please make sure to follo
 
 **DESCRIPTION**
 
-We need to replace the current UI of the Canvasboard with a better user friendly UI. This idea is focused on replacing the current UI with a better one along with adding new features to make it more user friendly.
+We currently don't have a great user-friendly interface of Canvasboard, which is affecting it's use rate. This idea is focused on replacing the current UI with a better one along with adding new features to make it more user friendly.
  
 **DELIVERABLE:**
 
@@ -116,7 +116,7 @@ Plugins in Canvasboard gives you flexibility to add customized functionality and
 Do you have any innovative features or certain improvements in your mind and want to implement it? We heartily welcome your ideas for Canvasbird. You just need to come up with a good proposal having the following details-
 
 - [ ] A clear and precise description of your idea.
-- [ ] Explain your idea using Wireframes, prototype, images etc. Try to be as specific as possible and provide as much detail as possible.
+- [ ] Explain your idea using wireframes, prototype, images etc. Try to be as specific as possible and provide as much detail as possible.
 - [ ] How you are going to implement it. Try to provide as many details as possible.
 - [ ] Who are the people that will be benefited by this project?
 - [ ] How is you project different from it’s alternatives (if any)
