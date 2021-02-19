@@ -32,7 +32,7 @@ Canvasboard is being used by demographics of all ages and requirements. In such 
     - [ ] See last accessed time
     - [ ] See created time
     - [ ] Delete folder
-- [ ] A Plugins detail web page containing the details and expected behaviour of all the canvasboard plugins
+- [ ] A Plugins detail web page containing the details and expected behaviour of all the Canvasboard plugins
 
 
 **Mentors:** [@goliakshay357](https://github.com/goliakshay357) [@aSquare14](https://github.com/aSquare14) 
@@ -53,7 +53,7 @@ Canvasboard is being used by demographics of all ages and requirements. In such 
 
 **DESCRIPTION**
 
-As Canvasboard is constantly growing it’s reach, we need to fix the missing kinks in its features along with adding new ones. The main aim of this project is to fix the minor left out kinks in the current features along with adding new additional features to provide more flexibility and user-friendly environment. 
+As Canvasboard is constantly growing in its reach, we need to make it better in terms of User interface and features. The main aim of this project is to fix the minor left out kinks in the current features along with adding new additional features to provide more flexibility and user-friendly environment. 
 
 **EXPECTED DELIVERABLE:**
 
@@ -121,13 +121,13 @@ Plugins in Canvasboard gives you flexibility to add customized functionality and
 ## PROJECT 4 - Enhancing Backend Service
 
 **DESCRIPTION**
-Enhancing the backend with the deliverables mentioned will bring a better user experience and increase our system's reliability to serve users faster. We are going autonomous now; setting up ci/cd pipelines, unit testing, and better code documentation will help future contributors.  Keeping the best practices in mind of a popular tech stack that we use at canvasboard -MEAN Stack; we acknowledge the robust features that it brings to the table, and we are open to such other features.
+Enhancing the backend with the deliverables mentioned will bring a better user experience and increase our system's reliability to serve users faster. We are going autonomous now; setting up CI/CD pipelines, unit testing, and better code documentation will help future contributors.  Keeping the best practices in mind of a popular tech stack that we use at Canvasboard -MEAN Stack; we acknowledge the robust features that it brings to the table, and we are open to such other features.
 
 **EXPECTED DELIVERABLES:**
 - [ ] Implement oAuth (Social Logins like Google) (Backend Integration)
 - [ ] Unit Testing in backend 
 - [ ] Refactor backend codebase with best practices and properly document the changes
-- [ ] Schema and respective api changes for Files and Folders.
+- [ ] Schema and respective API changes for Files and Folders.
 - [ ] Setting up CI/CD pipelines for automation and reliability. 
 
 
