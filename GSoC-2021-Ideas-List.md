@@ -12,103 +12,137 @@ We encourage students to come up with their own ideas. Please make sure to follo
 * Mailing list: [canvasbird_mailing_list](https://canvasbird.substack.com/p/coming-soon?r=gu18e&utm_campaign=post&utm_medium=web&utm_source=copy)
 
 
-## PROJECT 1 - Improvement in Canvasboard UI
+## PROJECT 1 - Enhancing Canvasboard User Interface
 
 **DESCRIPTION**
 
-We currently don't have a great user-friendly interface of Canvasboard, which is affecting it's use rate. This idea is focused on replacing the current UI with a better one along with adding new features to make it more user friendly.
+Canvasboard is being used by demographics of all ages and requirements. In such a case it is imperative that the UI/UX of the application is on par with the user expectations. The participating students are expected to come up with low fidelity wireframe designs using tools like Sketch or Figma and  implement the proposed designs during the GSoC period.
  
-**DELIVERABLE:**
+**EXPECTED DELIVERABLE:**
 
-- [ ] Come up with a better UI/UX design for the Canvasboard in the form of wireframe, figma etc.
-- [ ] Code the proposed design
-- [ ] Pin features for files and folders
-- [ ] Adding user specific filters to the files and folders
-- [ ] Sort files and folders based on filters, last accessed on etc.
-- [ ] Feature to make copy of a file inside the workspace
+- [ ] Come up with a better UI/UX design for the Canvasboard web application in the form of wireframe, figma etc.
+- [ ] Code the proposed designs in angular.
+- [ ] Feature to Pin files and folders for easy access
+- [ ] Adding custom labels to the files and folders to filter as per requirements.
+- [ ] Sort files and folders based on last accessed, created on etc.
+- [ ] Feature to make a copy of a file inside the workspace.
 - [ ] Toolbar menu for each folder containing following features
     - [ ] Change the background colour
     - [ ] Edit labels
     - [ ] See last accessed time
     - [ ] See created time
     - [ ] Delete folder
-- [ ] A Plugins details web page containing the details and expected behaviour of all the canvasboard plugins
+- [ ] A Plugins detail web page containing the details and expected behaviour of all the canvasboard plugins
 
 
-**MENTOR:** [@goliakshay357](https://github.com/goliakshay357) [@aSquare14](https://github.com/aSquare14) 
+**Mentors:** [@goliakshay357](https://github.com/goliakshay357) [@aSquare14](https://github.com/aSquare14) 
 
-**SKILLS:** Angular 11, NodeJS, Typescript, Javascript
+**Knowledge/skills required:** Angular 11, NodeJS, Typescript, Javascript
 
-**SKILL LEVEL:** Easy
+**Skill level:** Easy
 
-**GET STARTED:** Try solving opened issues in Canvasboard (note that there are some issues labelled with `GSoC-2021`)
+**Get Started:** Try solving opened issues in Canvasboard (note that there are some issues labelled with `GSoC-2021`)
 
-**RESOURCES:**
-
-* https://angular.io/tutorial
+**Resources:**
+* https://angular.io/docs
+* https://sass-lang.com/documentation
+* https://api.jquery.com/
 
 
 ## PROJECT 2 - Canvasboard - Enhancements and New Features
 
 **DESCRIPTION**
 
-As Canvasboard is being used by many schools and universities, we are getting constant feedback from them and this project aims to incorporate all the requested changes along with adding new features to make it more user friendly.
+As Canvasboard is constantly growing it’s reach, we need to fix the missing kinks in its features along with adding new ones. The main aim of this project is to fix the minor left out kinks in the current features along with adding new additional features to provide more flexibility and user-friendly environment. 
 
-**DELIVERABLE:**
+**EXPECTED DELIVERABLE:**
 
-- [ ] Enhance existing board
+- [ ] Enhance existing board plugin
     - [ ] Increase board size automatically when filled
     - [ ] Auto scroll or resize when size is not as expected
     - [ ] Download the white-board as svg/png
-- [ ] Add Social Login - Sign In/Login using Google and GitHub account
-- [ ] Sharable link generator for viewing or editing files
-- [ ] Directory tree structure for quick navigation between files and folders
-- [ ] Presentation View of the file
-- [ ] Feature to download the file as PDF
-- [ ] Comments section in each files
-- [ ] Feature to make cards private(shouldn't be visible when shared)
+- [ ] Generate a shareable link for viewing and editing the file.
+- [ ] Directory tree structure toolbar for quick navigation between files.
+- [ ] Presentation View of the file to run in full screen mode.
+- [ ] Download file in the form of PDF
+- [ ] Enable user’s comments in each file
+- [ ] Feature to make cards private in the files(shouldn't be visible when shared)
 
 
-**MENTOR:** [@Ashish](https://github.com/AsishRaju) [@kingavatar](https://github.com/kingavatar) 
+**Mentors:** [@Kajol-Kumari](https://github.com/Kajol-Kumari) [@aSquare14](https://github.com/aSquare14) [@Chandana](https://www.linkedin.com/in/chandanakotta/)
+ 
 
-**SKILLS:** Angular 11, NodeJS, Typescript, Javascript
+**Knowledge/Skills required:** Typescript, Angular, NodeJS 
 
-**SKILL LEVEL:** Medium
+**Skill Level:** Medium
 
-**GET STARTED:** Try solving opened issues in Canvasboard (note that there are some issues labelled with `GSoC-2021`)
+**Get Started:** Try solving opened issues in Canvasboard (note that there are some issues labelled with `GSoC-2021`)
 
-**RESOURCES:**
-* 
+**Resources:**
+* https://angular.io/docs
+* https://www.typescriptlang.org/docs/handbook/intro.html
+* https://api.jquery.com/
+
 
 ## PROJECT 3 - Build Interactive Plugins
 
 **DESCRIPTION:**
 
-Plugins in Canvasboard gives you flexibility to add customized functionality and that is what makes the platform unique. More the plugins of different use cases, the more robust the platform is. Building and publishing a plugin is as simple as writing required HTML, CSS and Typescript code in Canvasboard. The goal his project is to build and publish interactive plugins
+Plugins in Canvasboard gives you flexibility to add customized functionality and that is what makes the platform unique. Building and publishing a plugin is as simple as writing required HTML, CSS and Typescript code in Canvasboard. The goal of his project is to build and publish suggested plugins. Students are encouraged to come up with their own plugin ideas and suggestions.
 
-**DELIVERABLE:**
+**EXPECTED DELIVERABLE:**
 
-- [ ] Web based Code Editor
-- [ ] Interactive Graphs by CSV/JSON Upload
-- [ ] LateX support on text editor
-- [ ] Math equations support on text editor
-- [ ] Language translator support on text editor
-- [ ] Todo list plugin
+- [ ] Robust web based code editor as a plugin
+- [ ] Generate interactive graphs by uploading CSV/JSON files.
+- [ ] Text Editor Enhancements
+    - [ ] LateX support
+    - [ ] Math equations support
+    - [ ] Language translator support
+- [ ] Todo list plugin with priority labels for task Management
 - [ ] Bookmark plugin
-    - [ ] Plugin to bookmarks the important links
-    - [ ] Convert Embed links to bookmark when refused to show (youtube, refused websites)
+    - [ ] Plugin to bookmark the important links with auto display of metadata.
+    - [ ] Convert Embed links to bookmark when a website refuses it to open
 
-**MENTOR:** [@Kajol-Kumari](https://github.com/Kajol-Kumari) [@goliakshay357](https://github.com/goliakshay357) 
+**Mentors:** [@kingavatar](https://github.com/kingavatar) [@goliakshay357](https://github.com/goliakshay357) 
 
-**SKILLS:** Angular 11, NodeJS, Typescript, Javascript
+**Knowledge/Skills required:** Typescript, Jquery, Angular 11, NodeJS
 
-**SKILL LEVEL:** Medium
+**Skill Level:** Medium
 
-**GET STARTED:** Try solving opened issues in Canvasboard (note that there are some issues labelled with `GSoC-2021`)
+**Get Started:** Try solving opened issues in Canvasboard (note that there are some issues labelled with `GSoC-2021`)
 
-**RESOURCES:** 
+**Resources:** 
+* https://angular.io/docs
+* https://api.jquery.com/
+* https://www.typescriptlang.org/docs/handbook/intro.html
 * http://asciimath.org/
-* https://www.npmjs.com/package/language-translator
+
+
+## PROJECT 4 - Enhancing Backend Service
+
+**DESCRIPTION**
+Enhancing the backend with the deliverables mentioned will bring a better user experience and increase our system's reliability to serve users faster. We are going autonomous now; setting up ci/cd pipelines, unit testing, and better code documentation will help future contributors.  Keeping the best practices in mind of a popular tech stack that we use at canvasboard -MEAN Stack; we acknowledge the robust features that it brings to the table, and we are open to such other features.
+
+**EXPECTED DELIVERABLES:**
+- [ ] Implement oAuth (Social Logins like Google) (Backend Integration)
+- [ ] Unit Testing in backend 
+- [ ] Refactor backend codebase with best practices and properly document the changes
+- [ ] Schema and respective api changes for Files and Folders.
+- [ ] Setting up CI/CD pipelines for automation and reliability. 
+
+
+**Mentors:**  [@Ashish](https://github.com/AsishRaju) [@Kajol-Kumari](https://github.com/Kajol-Kumari) [@Chandana](https://www.linkedin.com/in/chandanakotta/)
+
+**Knowledge/Skills required:** NodeJS, MongoDB, Docker
+
+**Skill Level:** Medium
+
+**Get Started:** Try solving opened issues in Canvasboard (note that there are some issues labelled with `GSoC-2021`)
+
+**Resources:** 
+* https://docker-curriculum.com/
+* https://mongoosejs.com/docs/guide.html
+* https://docs.github.com/en/actions
 
 
 ## Your Idea!!
