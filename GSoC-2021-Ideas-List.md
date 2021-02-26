@@ -12,7 +12,7 @@ We encourage students to come up with their own ideas. Please make sure to follo
 * Mailing list: [canvasbird_mailing_list](https://canvasbird.substack.com/p/coming-soon?r=gu18e&utm_campaign=post&utm_medium=web&utm_source=copy)
 
 
-## PROJECT 1 - Enhancing Canvasboard User Interface
+## PROJECT 1 - Enhancement in Canvasboard Frontend
 
 **DESCRIPTION**
 
